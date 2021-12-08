@@ -1,1 +1,1 @@
-Welcome to the bluestar wiki!
+Welcome to the Bluestar wiki!
